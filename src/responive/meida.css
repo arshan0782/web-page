@@ -1,0 +1,257 @@
+
+
+/* =========== TABLET ============= */
+
+@media (max-width: 1024px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 15px 25px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links li {
+    font-size: 14px;
+  }
+
+  .nav-links button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  /* TEXT */
+  .home h1,
+  .about-text h1,
+  .why-us-text h1 {
+    font-size: 36px;
+  }
+
+  /* CARDS */
+  .card {
+    width: 320px;
+  }
+
+  .box {
+    width: 300px;
+  }
+
+  .team-card {
+    width: 240px;
+  }
+
+  .footer {
+    padding: 50px 30px 20px;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .menu-icon {
+    display: block;
+    font-size: 26px;
+    color: white;
+    z-index: 101;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 50px;
+    right: -100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 30px 0;
+    gap: 20px;
+
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+
+    transition: 0.4s ease;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links li {
+    font-size: 18px;
+  }
+
+  .nav-links button {
+    margin-top: 10px;
+  }
+
+  /* HOME */
+  .home {
+    padding: 140px 20px 80px;
+  }
+
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .home p {
+    font-size: 14px;
+  }
+
+  /* BUTTONS */
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn1, .btn2 {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* HERO */
+  .hero-container {
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  /* ABOUT */
+  .about {
+    padding: 80px 20px;
+  }
+
+  .about-text h1 {
+    font-size: 28px;
+  }
+
+  /* CARDS */
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  /* VALUE */
+  .value-cards {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  /* WHY US */
+  .why-us-text h1 {
+    font-size: 28px;
+  }
+
+  .why-us-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  /* TEAM */
+  .team-text h1 {
+    font-size: 28px;
+  }
+
+  .team-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .img-box {
+    height: 250px;
+  }
+
+  /* FAQ */
+  .faq-header h1 {
+    font-size: 26px;
+  }
+
+  .accordion {
+    padding: 0 10px;
+  }
+
+  /* CTA */
+  .cta {
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .cta h2 {
+    font-size: 22px;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .navbar h2 {
+    font-size: 20px;
+  }
+
+  .nav-links li {
+    font-size: 16px;
+  }
+
+  /* TEXT */
+  .home h1 {
+    font-size: 24px;
+  }
+
+  .about-text h1,
+  .why-us-text h1,
+  .team-text h1 {
+    font-size: 24px;
+  }
+
+  /* BUTTONS */
+  .btn1, .btn2 {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  /* TEAM */
+  .team-card {
+    max-width: 280px;
+  }
+
+}
